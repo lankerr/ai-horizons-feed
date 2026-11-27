@@ -1,0 +1,3 @@
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+bit-student-feed @ git+https://github.com/lankerr/bit-student-feed.git@585b497f4dbc6825ed248e6f2c9af30f58a0f22f

@@ -1,0 +1,178 @@
+{
+  "collected": "2026-11-27T13:56:48+08:00",
+  "from_archive": 0,
+  "heat_errors": [],
+  "live_unique": 616,
+  "logs": [
+    {
+      "count": 4,
+      "errors": [],
+      "source": "北理工人工智能学院",
+      "state": "成功"
+    },
+    {
+      "count": 9,
+      "errors": [],
+      "source": "北理工新闻网·教学科研",
+      "state": "成功"
+    },
+    {
+      "count": 1,
+      "errors": [],
+      "source": "中科院自动化所",
+      "state": "成功"
+    },
+    {
+      "count": 6,
+      "errors": [],
+      "source": "中国科学院·科研进展",
+      "state": "成功"
+    },
+    {
+      "count": 15,
+      "errors": [],
+      "source": "中科院重大科技基础设施共享服务平台",
+      "state": "成功"
+    },
+    {
+      "count": 7,
+      "errors": [],
+      "source": "上海人工智能实验室",
+      "state": "成功"
+    },
+    {
+      "count": 15,
+      "errors": [],
+      "source": "NVIDIA 中文技术博客",
+      "state": "成功"
+    },
+    {
+      "count": 18,
+      "errors": [],
+      "source": "NVIDIA 中国官方博客",
+      "state": "成功"
+    },
+    {
+      "count": 10,
+      "errors": [],
+      "source": "PyTorch 官方博客",
+      "state": "成功"
+    },
+    {
+      "count": 398,
+      "errors": [],
+      "source": "arXiv · cs.AI",
+      "state": "成功"
+    },
+    {
+      "count": 0,
+      "errors": [],
+      "source": "arXiv · cs.CV",
+      "state": "成功"
+    },
+    {
+      "count": 177,
+      "errors": [],
+      "source": "arXiv · cs.CL",
+      "state": "成功"
+    },
+    {
+      "count": 12,
+      "errors": [],
+      "source": "PyPI · mineru",
+      "state": "成功"
+    },
+    {
+      "count": 0,
+      "errors": [],
+      "source": "PyPI · paddleocr",
+      "state": "成功"
+    },
+    {
+      "count": 12,
+      "errors": [],
+      "source": "PyPI · funasr",
+      "state": "成功"
+    },
+    {
+      "count": 0,
+      "errors": [],
+      "source": "PyPI · rapidocr",
+      "state": "成功"
+    },
+    {
+      "count": 0,
+      "errors": [],
+      "source": "魔搭 · Qwen",
+      "state": "成功"
+    },
+    {
+      "count": 0,
+      "errors": [],
+      "source": "魔搭 · deepseek-ai",
+      "state": "成功"
+    },
+    {
+      "count": 0,
+      "errors": [],
+      "source": "魔搭 · OpenBMB",
+      "state": "成功"
+    },
+    {
+      "count": 0,
+      "errors": [],
+      "source": "魔搭 · OpenDataLab",
+      "state": "成功"
+    },
+    {
+      "count": 1,
+      "errors": [],
+      "source": "魔搭 · moonshotai",
+      "state": "成功"
+    },
+    {
+      "count": 5,
+      "errors": [],
+      "source": "魔搭 · Shanghai_AI_Laboratory",
+      "state": "成功"
+    }
+  ],
+  "since": "2026-10-29",
+  "unique": 616,
+  "statuses": {
+    "规则暂缓": 37,
+    "排除": 6,
+    "候选": 31,
+    "备查": 8,
+    "待精审": 532,
+    "校验未通过": 2
+  },
+  "model_counts": {
+    "deepseek-v4-flash-w8a8-mtp": 45
+  },
+  "review_attempted_this_run": 0,
+  "model_errors": [],
+  "validation_errors": {
+    "2033edfd35798bb8": "模型擅自添加链接",
+    "9e066b9850c0a073": "引文与原文不符"
+  },
+  "title_screened": 579,
+  "title_nominated": 75,
+  "screening_errors": [],
+  "edited": [
+    "f3f41a1cad66c448",
+    "82e761366d4d9771",
+    "45dd0068eb4de08f",
+    "f839edadeae6d529",
+    "565a58087c82fc5f"
+  ],
+  "measured": 55,
+  "selected": [
+    "82e761366d4d9771",
+    "f839edadeae6d529",
+    "45dd0068eb4de08f",
+    "565a58087c82fc5f",
+    "f3f41a1cad66c448"
+  ],
+  "raw": 690
+}

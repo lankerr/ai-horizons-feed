@@ -1,0 +1,18 @@
+{
+  "sites": [
+    {"name":"北理工人工智能学院","url":"https://ai.bit.edu.cn/xwdt/index.htm","links":"li a.item[href$='.htm']","body":".article"},
+    {"name":"北理工新闻网·教学科研","url":"https://www.bit.edu.cn/xww/jxky/index.htm","links":".newsList10 li a[href$='.htm']","path":"[0-9a-f]{32}\\.htm$","body":".article"},
+    {"name":"中科院自动化所","url":"https://ia.cas.cn/kxyj/kydt_1/","links":"li a[title][href*='/t20']","body":".TRS_UEDITOR, .TRS_Editor"},
+    {"name":"中国科学院·科研进展","url":"https://www.cas.cn/syky/","links":"a[href*='/syky/'][href*='/t20']","body":".TRS_UEDITOR, .TRS_Editor"},
+    {"name":"中科院重大科技基础设施共享服务平台","url":"https://lssf.cas.cn/xwzx/kycg/","links":"dd.media-content > a","body":".TRS_UEDITOR, .TRS_Editor"},
+    {"name":"上海人工智能实验室","url":"https://www.shlab.org.cn/info","links":"a[href^='/news/']","path":"/news/[0-9]+$","body":".m-txt"}
+  ],
+  "project_feeds":[
+    {"name":"NVIDIA 中文技术博客","url":"https://developer.nvidia.cn/blog/feed/"},
+    {"name":"NVIDIA 中国官方博客","url":"https://blogs.nvidia.cn/feed/"},
+    {"name":"PyTorch 官方博客","url":"https://pytorch.org/blog/feed/"}
+  ],
+  "paper_feeds":["cs.AI","cs.CV","cs.CL"],
+  "model_publishers":["Qwen","deepseek-ai","OpenBMB","OpenDataLab","moonshotai","Shanghai_AI_Laboratory"],
+  "packages":["mineru","paddleocr","funasr","rapidocr"]
+}

@@ -1,0 +1,58 @@
+{
+  "collected": "2026-11-27T14:41:03+08:00",
+  "since": "2026-11-20",
+  "until": "2026-11-26",
+  "logs": [
+    {
+      "source": "AI News Tracker",
+      "issue": "2026-11-26",
+      "archive": "https://github.com/aredwan-xyz/ai-news-tracker/blob/7d567243be15a2003e23c58e43965efb889e42fc/news/2026-11-26.md",
+      "sha256": "2dd56f9f70af915237bdf37bfdf3ea660ae573a4ab6cd073f97f4ed2b1e6f91f",
+      "upstream": 65,
+      "by_source": {
+        "OpenAI News": 5,
+        "Google AI Blog": 5,
+        "NVIDIA AI": 5,
+        "Hugging Face": 5,
+        "AWS Machine Learning": 5,
+        "Apple ML Research": 5,
+        "MIT Technology Review": 5,
+        "The Verge AI": 5,
+        "Wired": 5,
+        "Ars Technica": 5,
+        "The Information AI": 5,
+        "IEEE Spectrum AI": 5,
+        "🔥 Trending on HackerNews": 5
+      },
+      "routing": {
+        "厂商客户案例": 3,
+        "日期缺失或超窗": 6,
+        "社区作者身份待核": 2,
+        "云服务专栏": 5,
+        "媒体或社区线索": 35,
+        "原文未取到可核段落": 0,
+        "进入采编池": 14
+      },
+      "count": 14,
+      "state": "成功",
+      "errors": []
+    }
+  ],
+  "heat_errors": [],
+  "unique": 14,
+  "statuses": {
+    "待精审": 11,
+    "规则暂缓": 3
+  },
+  "model_counts": {},
+  "review_attempted_this_run": 0,
+  "model_errors": [],
+  "validation_errors": {},
+  "title_screened": 0,
+  "title_nominated": 0,
+  "screening_errors": [],
+  "edited": [],
+  "measured": 3,
+  "selected": [],
+  "raw": 14
+}
